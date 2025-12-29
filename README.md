@@ -1,6 +1,6 @@
-<p align="center"><strong><em>Algorithmic Thinker · Math Enthusiast · Problem Solver . Optimizer</em></strong></p>
+<p align="center"><strong><em>Engineer at Heart · Math in Mind · DevOps in Practice</em></strong></p>
 
-<p align="center"><em>Classic · Analytical · Self-driven · Night owl · Minimalistic</em></p>
+<p align="center"><em>Classic · Systematic · Analytical · Self-driven · Night owl · Minimalistic</em></p>
 
 <p align="center">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lyteabovenyte&layout=compact&hide=jupyter%20notebook,html,java&cache_bust=0" alt="Top Langs">
@@ -17,5 +17,11 @@
 <p align="center"><strong>Focus Areas</strong></p>
 
 <p align="center">
-  Theoritical Machine Learning · Probability & Statistics · Optimization · Problem Solving
+  Infrastructure · CI/CD Systems · Observability & SLOs · Infrastructure as Code · Production Reliability
+</p>
+
+<p align="center"><strong>Hobbies</strong></p>
+
+<p align="center">
+    Theoritical Machine Learning · Probability & Statistics · Big Data Pipelines · Problem Solving
 </p>
